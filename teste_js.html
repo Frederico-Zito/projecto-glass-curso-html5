@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste JavaScript</title>
+
+    <script>
+        function acendelampada() {
+            document.getElementById("luz").src = "_imagens/lampada-acesa.jpg";
+        }
+        function apagalampada() {
+            document.getElementById("luz").src = "_imagens/lampada-apagada.jpg";
+        }
+        function quebrarlampada() {
+            document.getElementById("luz").src = "_imagens/lampada-quebrada.jpg";
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Acenda a lâmpada</h1>
+    <img src="_imagens/lampada-apagada.jpg" alt="" id="luz" onmousemove="acendelampada()" onmouseout="apagalampada()"
+        onclick="quebrarlampada()">
+
+</body>
+
+</html>
